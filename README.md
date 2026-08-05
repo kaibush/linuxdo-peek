@@ -23,3 +23,5 @@ LD Peek 的核心目标是在不离开当前 LinuxDO 列表页的情况下快速
 https://greasyfork.org/zh-CN/scripts/584017-ld-peek
 
 ## 截图
+<img width="200" height="158" alt="image" src="https://github.com/user-attachments/assets/b0d634f9-4a0a-4ff2-947c-e64dc72459bc" />
+<img width="179" height="200" alt="image" src="https://github.com/user-attachments/assets/a89f424e-e9ba-4b05-a33a-3b8585d4bfc0" />
